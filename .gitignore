@@ -1,0 +1,237 @@
+```gitignore
+############################################################
+# JAVA
+############################################################
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar
+*.gz
+*.7z
+*.log
+hs_err_pid*
+replay_pid*
+*.hprof
+
+############################################################
+# MAVEN
+############################################################
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+.mvn/wrapper/maven-wrapper.jar
+
+############################################################
+# GRADLE
+############################################################
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+############################################################
+# INTELLIJ IDEA
+############################################################
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+
+############################################################
+# ECLIPSE / SPRING TOOL SUITE
+############################################################
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+bin/
+
+############################################################
+# VISUAL STUDIO CODE
+############################################################
+.vscode/
+.history/
+*.code-workspace
+
+############################################################
+# NETBEANS
+############################################################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+############################################################
+# SPRING BOOT / APPLICATION
+############################################################
+application-local.properties
+application-dev.properties
+application-qa.properties
+application-prod.properties
+application-secret.properties
+application-*.local.yml
+application-*.local.yaml
+application-*.local.properties
+
+############################################################
+# ENVIRONMENT VARIABLES / SECRETS
+############################################################
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+credentials/
+config/secrets/
+
+############################################################
+# LOGS
+############################################################
+logs/
+log/
+*.log
+*.log.*
+spring.log
+
+############################################################
+# TEST REPORTS / COVERAGE
+############################################################
+test-output/
+surefire-reports/
+failsafe-reports/
+coverage/
+jacoco/
+*.exec
+*.lcov
+htmlcov/
+
+############################################################
+# DOCKER
+############################################################
+.docker/
+docker-compose.override.yml
+docker-compose.local.yml
+*.pid
+
+############################################################
+# KUBERNETES / HELM
+############################################################
+.helm/
+*.tgz
+kubeconfig
+kubeconfig.*
+.kube/
+secrets.yaml
+secrets.yml
+
+############################################################
+# DATABASE / CACHE / MESSAGE BROKERS
+############################################################
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+data/
+postgres-data/
+redis-data/
+kafka-data/
+zookeeper-data/
+rabbitmq-data/
+
+############################################################
+# NODE / ANGULAR (FRONTEND)
+############################################################
+node_modules/
+dist/
+.angular/
+.cache/
+.npm/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+
+############################################################
+# OPERATING SYSTEM
+############################################################
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+
+############################################################
+# TEMPORARY FILES
+############################################################
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+*.old
+*.cache
+*.pid
+*.seed
+
+############################################################
+# CLOUD / INFRASTRUCTURE
+############################################################
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+############################################################
+# SONARQUBE
+############################################################
+.scannerwork/
+.sonar/
+
+############################################################
+# MISCELLANEOUS
+############################################################
+*.DS_Store
+*.stackdump
+*.lock
+*.pid.lock
+```
